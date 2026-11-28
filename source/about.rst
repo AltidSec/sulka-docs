@@ -186,7 +186,7 @@ The last release supporting Scarthgap will be the 2026.12 release (see :ref:`Rel
 Releases & Versioning
 *********************
 
-A new version of Sulka is released roughly every four months, towards the end of March, June, September and December.
+A new version of Sulka is released roughly every three months, towards the end of March, June, September and December.
 
 The versioning scheme goes roughly as follows:
 
