@@ -177,11 +177,8 @@ Supported Yocto Versions
 
 The primary goal of Sulka is to support the latest long-term support release of Yocto (currently Wrynose).
 
-In addition, limited support is currently given to the previous LTS release, Scarthgap.
-The support is limited to the ``systemd`` init manager.
-The Raspberry Pi 4 hardware reference has worked in the past but is no longer supported: it may or may not work, and it is not actively tested.
-The same applies to ``sysvinit``.
-The last release supporting Scarthgap will be the 2026.12 release (see :ref:`Releases & Versioning`), so it is recommended to start updating to Wrynose as soon as possible.
+The previous LTS release, Scarthgap, was supported until the 2026.12 release (see :ref:`Releases & Versioning`).
+The Scarthgap branches of the repositories are deprecated and receive no further updates, so if you are still on Scarthgap, update to Wrynose.
 
 Releases & Versioning
 *********************
