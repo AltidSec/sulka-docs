@@ -202,10 +202,12 @@ The following table shows the Sulka releases that are based on different version
 Starting from 1.0.0 / 0.6.0, the matching releases share a common name of the form year.month, named after the month they were released in: 1.0.0 and 0.6.0 are together the 2026.06 release.
 Earlier releases have no common name.
 The releases sharing the same common release name should be identical from the Sulka feature point of view, so for example documentation for the version 1.0.0 should apply to 0.6.0.
+The exception is 2026.12, the last Scarthgap release, where most of the new features are only in the Wrynose version 1.2.0.
 
 =========== =============== =================
 Common name Wrynose (1.n.n) Scarthgap (0.n.n)
 =========== =============== =================
+2026.12     1.2.0           0.8.0 *
 2026.09     1.1.0           0.7.0
 2026.06     1.0.0           0.6.0
 \           \               0.5.1
